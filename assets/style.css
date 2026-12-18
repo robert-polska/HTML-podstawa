@@ -817,3 +817,14 @@ footer::before {
 .plan-note { max-width: 760px; margin: 24px auto 0; text-align: center; font-size: .9rem; color: var(--w50); }
 .plan-note a { color: var(--cyan4); }
 @media (max-width: 768px) { .plans { grid-template-columns: 1fr; } }
+
+/* ── NEL ── */
+#nel { background: linear-gradient(to bottom, var(--black), var(--bg1)); }
+.nel-intro { display: grid; grid-template-columns: 5fr 7fr; gap: 24px; align-items: start; }
+.nel-photo { grid-column: auto; }
+.nel-grid { grid-template-columns: repeat(2, 1fr); }
+.nel-plans { grid-template-columns: repeat(3, 1fr); max-width: 1100px; }
+.nel-plans li { display: list-item; list-style: disc; margin-left: 18px; }
+.nel-price { font-family: 'JetBrains Mono', monospace; font-size: 1.6rem; font-weight: 700; color: #fff; margin: -8px 0 18px; }
+@media (max-width: 899px) { .nel-intro { grid-template-columns: 1fr; } .nel-plans { grid-template-columns: 1fr; } }
+@media (max-width: 640px) { .nel-grid { grid-template-columns: 1fr; } }
