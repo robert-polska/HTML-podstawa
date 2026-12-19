@@ -828,3 +828,22 @@ footer::before {
 .nel-price { font-family: 'JetBrains Mono', monospace; font-size: 1.6rem; font-weight: 700; color: #fff; margin: -8px 0 18px; }
 @media (max-width: 899px) { .nel-intro { grid-template-columns: 1fr; } .nel-plans { grid-template-columns: 1fr; } }
 @media (max-width: 640px) { .nel-grid { grid-template-columns: 1fr; } }
+
+/* ── ODŚWIEŻENIE 12.2026 ── */
+.feat-grid { grid-template-columns: repeat(4, 1fr); }
+.niez-grid, .real-grid { grid-template-columns: repeat(3, 1fr); }
+.shots .shot { align-self: start; }
+#niezawodnosc { background: linear-gradient(to bottom, var(--bg1), var(--black)); }
+.hero-cta { flex-wrap: wrap; gap: 14px; }
+@media (max-width: 1099px) { .feat-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 899px) { .niez-grid, .real-grid { grid-template-columns: 1fr; } }
+@media (max-width: 640px) { .feat-grid { grid-template-columns: 1fr; } }
+@media (max-width: 640px) {
+  .compare-head, .compare-row { grid-template-columns: .9fr 1fr 1.2fr; }
+  .compare-head-cell { padding: 12px 8px; font-size: .58rem; letter-spacing: .06em; }
+  .compare-cell { padding: 12px 8px; font-size: .76rem; gap: 4px; text-align: center; }
+  .compare-cell .no, .compare-cell .yes { font-size: .74rem; }
+  .demo-status { display: none; }
+  .demo-tab { padding: 6px 8px; }
+  .demo-footer { flex-wrap: wrap; gap: 4px 14px; height: auto; padding: 6px 12px; }
+}
